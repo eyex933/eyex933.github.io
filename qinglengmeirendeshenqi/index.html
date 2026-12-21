@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清冷美人的神奇游戏_抹茶冰沙全文免费_清冷美人阅读</title>
+<meta name="description" content="清冷美人的神奇游戏by抹茶冰沙全文免费阅读站点，提供作品简介、角色档案、章节微评与延伸阅读，界面清新易读，支持章节筛选与收藏。">
+<meta name="keywords" content="清冷美人的神奇游戏,抹茶冰沙,全文免费,清冷美人">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qinglengmeiren.example/">
+<meta property="og:title" content="清冷美人的神奇游戏_抹茶冰沙全文免费_清冷美人阅读">
+<meta property="og:description" content="清冷美人的神奇游戏by抹茶冰沙全文免费阅读站点，提供作品简介、角色档案、章节微评与延伸阅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-deep:#1d3d41;
+  --brand-soft:#7fb3ab;
+  --accent:#c98b6b;
+  --ink:#1c2b2d;
+  --ink-soft:#4a5d5f;
+  --line:#dbe6e3;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(29,61,65,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--brand-deep);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5em;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45em;padding:.7em 1.5em;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-soft));color:#fff;font-weight:600;
+  border:none;cursor:pointer;font-size:.95rem;transition:transform .25s ease,box-shadow .25s ease,opacity .25s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 22px rgba(47,93,98,.28);}
+.btn:active{transform:translateY(0);}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand-soft);}
+.btn.ghost:hover{background:rgba(127,179,171,.14);box-shadow:none;}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+::selection{background:rgba(201,139,107,.28);}
+
+/* ===== 顶部进度与导航 ===== */
+.progress-bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:60;}
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(244,249,247,.88);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-soft));color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .25s ease,color .25s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(127,179,171,.2);color:var(--brand-deep);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:19px;height:2px;background:var(--brand-deep);border-radius:2px;transition:transform .25s ease,opacity .25s ease;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+   radial-gradient(560px 340px at 12% 8%,rgba(127,179,171,.35),transparent 70%),
+   radial-gradient(520px 320px at 88% 92%,rgba(201,139,107,.22),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);color:var(--brand-deep);margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.08rem);max-width:46ch;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 1.7rem;list-style:none;padding:0;}
+.hero-meta li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.34rem .9rem;
+  font-size:.85rem;color:var(--brand-deep);box-shadow:0 3px 10px rgba(29,61,65,.05);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-fig{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.7);
+}
+.hero-fig img{aspect-ratio:4/3.4;object-fit:cover;transition:transform .8s ease;}
+.hero-fig:hover img{transform:scale(1.05);}
+.hero-fig figcaption{
+  position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.9);
+  border-radius:14px;padding:.6rem .85rem;font-size:.82rem;color:var(--brand-deep);backdrop-filter:blur(6px);
+}
+
+/* ===== 通用 section ===== */
+.section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);}
+.cols-3{grid-template-columns:repeat(3,1fr);}
+.cols-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:0 4px 18px rgba(29,61,65,.05);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card .icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(140deg,rgba(47,93,98,.12),rgba(127,179,171,.28));color:var(--brand-deep);font-size:1.15rem;
+}
+.card p:last-child{margin-bottom:0;}
+
+/* ===== 简介 + 数据 ===== */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start;}
+.stat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;list-style:none;padding:0;margin:0;}
+.stat-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;}
+.stat-list b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2;}
+.stat-list span{font-size:.82rem;color:var(--ink-soft);}
+.quote{
+  border-left:4px solid var(--accent);background:linear-gradient(90deg,rgba(201,139,107,.1),transparent);
+  padding:.9rem 1.1rem;border-radius:0 14px 14px 0;font-style:italic;color:var(--brand-deep);
+}
+
+/* ===== 筛选区 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.72rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-input::placeholder{color:#9aa8a6;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:background .25s ease,color .25s ease,border-color .25s ease;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-count{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.2rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.chapter:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.chapter h3{margin:0;font-size:1.02rem;}
+.chapter .tag{font-size:.74rem;letter-spacing:.08em;color:var(--accent);font-weight:700;}
+.chapter p{font-size:.9rem;margin:0;}
+.chapter-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.8rem;
+  color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .25s ease;
+}
+.mini-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+.mini-btn[aria-pressed="true"]{background:rgba(201,139,107,.14);border-color:var(--accent);color:#a2653f;}
+.like-btn{display:inline-flex;align-items:center;gap:.35em;}
+.like-btn[aria-pressed="true"]{background:rgba(47,93,98,.1);border-color:var(--brand-soft);color:var(--brand-deep);}
+.empty-hint{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:16px;}
+
+/* ===== 角色/人物 ===== */
+.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.role{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:transform .3s ease,box-shadow .3s ease;}
+.role:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.role img{aspect-ratio:16/11;object-fit:cover;transition:transform .7s ease;}
+.role:hover img{transform:scale(1.06);}
+.role-body{padding:1.1rem 1.2rem 1.3rem;}
+.role-body .role-name{font-weight:700;color:var(--brand-deep);margin:0 0 .25rem;font-size:1.02rem;}
+.role-body .role-tag{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.role-body p{font-size:.9rem;margin:.55rem 0 0;}
+
+/* ===== 长文解析 ===== */
+.article-flow{max-width:74ch;}
+.article-flow h3{margin-top:1.6rem;}
+.article-flow ul{padding-left:1.2rem;color:var(--ink-soft);font-size:.95rem;}
+.article-flow li{margin-bottom:.5rem;}
+.note-box{
+  background:linear-gradient(135deg,rgba(47,93,98,.08),rgba(127,179,171,.16));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;margin:1.4rem 0;
+}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:background .25s ease;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary:hover{background:rgba(127,179,171,.1);}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.05rem;transition:transform .25s ease;}
+.faq details[open] summary::after{content:"－";}
+.faq .faq-body{padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-soft);}
+
+/* ===== 订阅/CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));border-radius:26px;padding:clamp(1.8rem,4vw,2.8rem);
+  color:#eaf4f1;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(234,244,241,.86);}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 180px;min-width:0;padding:.75rem 1.05rem;border-radius:999px;border:1px solid rgba(234,244,241,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.93rem;
+}
+.cta-form input::placeholder{color:rgba(234,244,241,.7);}
+.cta-form .btn{background:#eaf4f1;color:var(--brand-deep);}
+.cta-form .btn:hover{background:#fff;}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);opacity:0;pointer-events:none;
+  background:var(--brand-deep);color:#eaf4f1;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(29,61,65,.35);transition:opacity .3s ease,transform .3s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== 返回顶部 ===== */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(47,93,98,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ===== 页脚 ===== */
+.site-footer{background:var(--brand-deep);color:rgba(234,244,241,.82);margin-top:2rem;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer p{color:rgba(234,244,241,.72);font-size:.9rem;}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-list a{color:rgba(234,244,241,.78);transition:color .25s ease;}
+.footer-list a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(234,244,241,.18);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:rgba(234,244,241,.62);
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-fig{order:-1;}
+  .intro-grid{grid-template-columns:1fr;}
+  .chapter-grid{grid-template-columns:repeat(2,1fr);}
+  .role-grid{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4%;display:none;
+    box-shadow:0 16px 28px rgba(29,61,65,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.75rem .6rem;border-radius:10px;}
+  .site-header .wrap{position:relative;}
+  .cols-3,.cols-2,.chapter-grid,.role-grid{grid-template-columns:1fr;}
+  .stat-list{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .nav-actions .btn{padding:.55rem 1.05rem;font-size:.86rem;}
+}
+@media (max-width:420px){
+  .hero-meta li{font-size:.79rem;padding:.3rem .75rem;}
+  .stat-list{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">清</span>
+        <span>清冷美人的神奇游戏</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">作品简介</a></li>
+        <li><a href="#chapters">章节导航</a></li>
+        <li><a href="#roles">人物档案</a></li>
+        <li><a href="#review">深度解析</a></li>
+        <li><a href="#faq">阅读问答</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn ghost" type="button" id="shareBtn">分享</button>
+        <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">全文免费 · 在线阅读</span>
+        <h1>清冷美人的神奇游戏：<em>抹茶冰沙</em>笔下的冷静与心跳</h1>
+        <p class="hero-lead">《清冷美人的神奇游戏》由抹茶冰沙创作，以清冷美人为主角，把一场看似平静的博弈写成了层层递进的情感推理。本站整理作品简介、章节脉络、人物档案与阅读问答，方便对“清冷美人的神奇游戏by抹茶冰沙全文免费”感兴趣的读者快速定位内容。</p>
+        <ul class="hero-meta">
+          <li>作者：抹茶冰沙</li>
+          <li>题材：都市 · 情感博弈</li>
+          <li>状态：全文免费阅读</li>
+          <li>更新记录：2026/12/3 整理</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#chapters">进入章节导航</a>
+          <a class="btn ghost" href="#about">先看作品简介</a>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="清冷美人的神奇游戏主题插画：夜色中的山峦与冷色天光，呼应清冷气质">
+        <figcaption>《清冷美人的神奇游戏》整体气质以冷调为主，情绪暗流藏在克制之下。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品简介</span>
+        <h2>清冷美人的神奇游戏讲了什么</h2>
+        <p>一个对情绪极度克制的角色，被一场无法退出的游戏牵入人群。她习惯用冷静判断代替情绪表达，却不得不在每一次选择中暴露真实的偏好。抹茶冰沙把“清冷”写成了处境，而不是标签。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <h3>故事底色：冷静是最好的保护色</h3>
+          <p>《清冷美人的神奇游戏》开篇并不急于推动感情线，而是先让读者理解清冷美人的日常：她说话简短，判断迅速，对过度热情保持距离。这样的性格让她在复杂关系里占据主动，也让她的每一次松动都有重量。抹茶冰沙在叙述中很少堆砌直白形容词，而是用动作、停顿和转述来呈现人物的克制。</p>
+          <p>所谓“神奇游戏”，并不是脱离现实的奇观展示，而是把日常里的选择权、信息差、立场与人情放进一个可观察的框架。参与者需要读懂规则，也需要读懂别人对自己的期待。清冷美人进入游戏的契机并不戏剧化，却足够自然，这让后续的每一次博弈都显得合理。</p>
+          <p>随着情节推进，读者会发现她并非没有温度，只是把温度放在更谨慎的位置。抹茶冰沙用较长的铺垫换取后段情绪的成立，因此《清冷美人的神奇游戏》更适合慢读。对于搜索“清冷美人的神奇游戏by抹茶冰沙全文免费”的读者来说，理解这条情绪逻辑，比记住具体桥段更能体会作品的耐读之处。</p>
+          <div class="quote">“她不是不动心，只是先算清了自己愿意付出多少。”——关于清冷美人的一种读法。</div>
+        </div>
+        <div>
+          <ul class="stat-list">
+            <li><b>12</b><span>条主线脉络梳理</span></li>
+            <li><b>5</b><span>位核心人物档案</span></li>
+            <li><b>8</b><span>个阅读问答条目</span></li>
+            <li><b>100%</b><span>全文免费阅读定位</span></li>
+          </ul>
+          <div class="note-box">
+            <h3>适合怎样的读者</h3>
+            <p>偏爱克制情感表达、喜欢观察式叙事、享受角色之间信息差博弈的读者，更容易在《清冷美人的神奇游戏》中找到共鸣。如果你习惯开着弹幕式吐槽阅读，也会惊讶于这个故事的耐心。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">章节导航</span>
+        <h2>按主题筛选《清冷美人的神奇游戏》阅读脉络</h2>
+        <p>下面把作品的主要段落按情绪进程拆成条目，可用关键词检索或点击标签过滤。点击“收藏”可标记你想回来重读的片段，点击“有用”记录你的阅读感受。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="visually-hidden" for="chapterSearch" style="position:absolute;left:-9999px;">搜索章节</label>
+        <input class="search-input" id="chapterSearch" type="search" placeholder="输入关键词，例如：试探、暴露、转折、结局" autocomplete="off">
+        <div class="chips" id="chipGroup">
+          <button class="chip" type="button" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="铺垫" aria-pressed="false">铺垫</button>
+          <button class="chip" type="button" data-filter="博弈" aria-pressed="false">博弈</button>
+          <button class="chip" type="button" data-filter="转折" aria-pressed="false">转折</button>
+          <button class="chip" type="button" data-filter="收束" aria-pressed="false">收束</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount">共 9 条脉络，当前显示 9 条。</p>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter" data-cat="铺垫" data-text="开场 清冷美人的日常 克制 距离感 信息差 规则">
+          <span class="tag">铺垫 · 01</span>
+          <h3>开场：把距离感写在细节里</h3>
+          <p>故事先建立清冷美人的行为习惯：不解释、不迎合、不轻易回应示好。抹茶冰沙用很小的动作完成人物立住，为后文的松动留出对照。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">42</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="铺垫" data-text="规则 神奇游戏 参与 选择权 信息差 引入">
+          <span class="tag">铺垫 · 02</span>
+          <h3>规则出现：游戏不是奇观，是处境</h3>
+          <p>“神奇游戏”的规则并不复杂，复杂的是参与者的动机。章节把规则说明穿插在对话里，读者需要自己拼出完整逻辑。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">37</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="博弈" data-text="第一次试探 语言 回应 情绪 克制 博弈">
+          <span class="tag">博弈 · 03</span>
+          <h3>第一次试探：谁先开口谁输</h3>
+          <p>这一段几乎全靠对话推进。清冷美人用最小信息量回应对方，反而让对方不断加码。抹茶冰沙把“沉默”写成了一种主动。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">58</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="博弈" data-text="旁观者 立场 人情 选择 关系 博弈">
+          <span class="tag">博弈 · 04</span>
+          <h3>旁观者入局：立场比答案重要</h3>
+          <p>当旁人开始表态，清冷美人的选择不再只是个人偏好，而变成一种公共判断。读者会在这里第一次感到她并非完全自由。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">46</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="转折" data-text="暴露 真实偏好 松动 转折 情绪 破防">
+          <span class="tag">转折 · 05</span>
+          <h3>第一次露出破绽：克制被打断</h3>
+          <p>她为一个并不划算的选择停下脚步。这个微小的偏离，比任何告白都更能说明她在意什么，也构成全书最重要的转折点之一。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">71</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="转折" data-text="代价 选择 转折 承担 后果 清冷美人">
+          <span class="tag">转折 · 06</span>
+          <h3>代价落地：选择开始反噬</h3>
+          <p>游戏吸引人之处在于每步都有代价。清冷美人算得清成本，却没算清自己愿意为谁承担，这让她的冷静第一次显得不够用。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">63</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="收束" data-text="摊牌 对话 真话 收束 情感 确认">
+          <span class="tag">收束 · 07</span>
+          <h3>摊牌时刻：说出口的话更短</h3>
+          <p>到了摊牌，人物的话反而更少。抹茶冰沙没有安排长篇剖白，只让两个人把最难说的一句讲清楚，其余交给之前的铺垫。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">54</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="收束" data-text="结局 余温 收束 清冷美人 神奇游戏 回味">
+          <span class="tag">收束 · 08</span>
+          <h3>结局：游戏结束，性格没有结束</h3>
+          <p>她仍然是那个清冷美人，只是懂得了什么时候不必再防备。结局没有把人物改成另一种性格，而是让她保留自己。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">69</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="铺垫" data-text="番外 日常 抹茶冰沙 免费 阅读 补充">
+          <span class="tag">补充 · 09</span>
+          <h3>番外气质：把锋利收回口袋</h3>
+          <p>补充段落更接近日常，节奏放缓，情绪浓度却更高。适合读完后回头翻看，用来确认人物在主线之外的可信度。</p>
+          <div class="chapter-foot">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="like-num">33</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的条目，试试“转折”“博弈”“结局”等关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">人物档案</span>
+        <h2>《清冷美人的神奇游戏》中值得留意的人物</h2>
+        <p>人物关系并不靠设定表交代，而是在一次次选择里浮现。下面按功能梳理核心角色，帮助读者在阅读时抓住对应关系。</p>
+      </div>
+      <div class="role-grid">
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70" alt="清冷美人主角形象：侧脸与冷光，体现克制而疏离的气质">
+          <div class="role-body">
+            <span class="role-tag">主角 · 清冷美人</span>
+            <p class="role-name">她：用冷静消化情绪</p>
+            <p>语言简短，判断准确，习惯先评估再回应。抹茶冰沙在她的独处段落里埋了大量细节，让她每一次破例都有迹可循。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=70" alt="对手角色形象：神情专注的男性侧影，对应书中不断加码的试探者">
+          <div class="role-body">
+            <span class="role-tag">对手 · 试探者</span>
+            <p class="role-name">他：不断加码的对话方</p>
+            <p>擅长用一句话逼出回应，表面上占了上风，实际上先动心。他与清冷美人的博弈构成全书张力主干。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=70" alt="旁观者角色形象：都市街景中的女性背影，代表书中立场摇摆的旁观者">
+          <div class="role-body">
+            <span class="role-tag">旁观者 · 立场</span>
+            <p class="role-name">她：替读者发问的人</p>
+            <p>她的存在让游戏规则被反复解释，也把私人情绪推成公共议题。读完会明白，旁观从来不是中立。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="同行者角色形象：暖光下的女性肖像，对应书中逐渐靠近主角的同行者">
+          <div class="role-body">
+            <span class="role-tag">同行者 · 缓释</span>
+            <p class="role-name">她：让节奏慢下来的人</p>
+            <p>她出现的段落往往不那么锋利，却承担了情绪落地的工作。抹茶冰沙用她提醒读者，清冷不等于孤立。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=70" alt="规则叙述者形象：逆光中的身影，对应书中解释游戏规则的关键人物">
+          <div class="role-body">
+            <span class="role-tag">规则叙述者 · 引线</span>
+            <p class="role-name">他：把规则讲得最冷静的人</p>
+            <p>他说话不带情绪，却每次都在推动局面。读者对他信任或怀疑，都会直接影响对“神奇游戏”的理解。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=70" alt="人群角色形象：城市人群中模糊的身影，对应书中不断加码的外部压力">
+          <div class="role-body">
+            <span class="role-tag">群像 · 外部压力</span>
+            <p class="role-name">他们：构成选择的重量</p>
+            <p>群像戏不多，却总在关键处出现。清冷美人的每个决定都要穿过这些目光，这也是《清冷美人的神奇游戏》的现实感来源。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="review">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">深度解析</span>
+        <h2>为什么“清冷美人的神奇游戏”读起来不腻</h2>
+        <p>把作品拆开看，会发现它在结构上相当克制：少解释，多留白；少反转，多积累。以下从叙事、人物与阅读体验三个角度展开。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>叙事：用留白代替说明</h3>
+          <p>抹茶冰沙很少直接写出人物的心理活动，而是让行为先发生。读者需要靠前后对照判断动机，这种阅读参与感让《清冷美人的神奇游戏》比一般直给式叙事更耐读。信息不是被告知，而是被推导出来的。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◇</div>
+          <h3>人物：清冷是一种成本结构</h3>
+          <p>清冷美人并非天生冷漠，她的疏离来自对关系成本的敏感。作品反复呈现她计算得失的过程，让她在松动的瞬间显得真实。性格因此不是标签，而是长期选择的结果，这也是主角最立得住的地方。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>体验：慢热之后有回甘</h3>
+          <p>前半段的铺垫容易让急性子读者低估它，但后段的每个转折都依赖前面埋下的细节。全文免费阅读的优势在于，读者可以按自己的节奏重读关键段落，确认那些被忽略的暗示。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌘</div>
+          <h3>语言：短句的锋利感</h3>
+          <p>对话是全书最重要的推进方式。清冷美人的句子普遍偏短，疑问句少，陈述句多，对方则频繁使用反问。句式的差异本身就是权力关系，读的时候不妨留意谁在提问、谁在回答。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>节奏：冷调与暖段交替</h3>
+          <p>作品整体保持冷色调，但每隔一段会插入相对松弛的生活场景，让情绪有缓冲区。这种交替既维持了清冷气质，也避免了整本书的压迫感过重。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">❖</div>
+          <h3>主题：选择权比胜负重要</h3>
+          <p>游戏最终检验的不是谁赢，而是谁在规则里保住了自己的选择权。清冷美人最后的答案不华丽，却与她的性格高度一致，这也让“清冷美人的神奇游戏”这个题目落到实处的意义。</p>
+        </article>
+      </div>
+
+      <div class="article-flow" style="margin-top:2.2rem;">
+        <h3>延伸：读懂这本书的三个提示</h3>
+        <ul>
+          <li>留意清冷美人每一次“没有回答”的场合，沉默在她身上往往比表态更有信息量。</li>
+          <li>把“神奇游戏”的规则当作隐喻来读，会发现现实中的职场、社交与亲密关系存在同构结构。</li>
+          <li>如果中途觉得节奏慢，可以先跳到转折段落再回看铺垫，两个方向的阅读体验完全不同。</li>
+        </ul>
+        <div class="note-box">
+          <h3>关于“全文免费阅读”的说明</h3>
+          <p>本站为《清冷美人的神奇游戏by抹茶冰沙全文免费》相关信息的整理与导读页面，围绕作品简介、章节脉络、人物档案与阅读问答提供检索索引。页面内容用于帮助读者理解作品结构，阅读请选择正规渠道获取完整内容，支持作者抹茶冰沙的创作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">阅读问答</span>
+        <h2>关于《清冷美人的神奇游戏》的常见疑问</h2>
+        <p>以下问题来自读者检索频率较高的方向，内容按阅读顺序排列，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>《清冷美人的神奇游戏》的作者是谁？</summary>
+          <div class="faq-body">作者为抹茶冰沙。作品以清冷美人为主角，围绕一场规则与情感交织的博弈展开，语言克制、节奏偏慢热，适合细读。</div>
+        </details>
+        <details>
+          <summary>哪里可以找到清冷美人的神奇游戏by抹茶冰沙全文免费内容？</summary>
+          <div class="faq-body">请通过正规阅读平台查找作品，并留意作者发布的更新与说明。本页仅提供作品导读、章节脉络与人物档案，帮助你判断是否适合自己。</div>
+        </details>
+        <details>
+          <summary>故事里“神奇游戏”到底是什么设定？</summary>
+          <div class="faq-body">它更接近一种把选择、信息差与人情关系放在明面上的情境框架。规则本身不复杂，复杂的是参与者在规则之下的动机与代价。</div>
+        </details>
+        <details>
+          <summary>清冷美人这个角色是不是很难共情？</summary>
+          <div class="faq-body">前期确实容易产生距离感，但作品给了她足够的行为逻辑。读到她第一次破例时，多数读者会调整对她的判断，这正是人物塑造的成功之处。</div>
+        </details>
+        <details>
+          <summary>这本书的感情线是主线还是辅助？</summary>
+          <div class="faq-body">感情线是推动人物选择的重要部分，但并非唯一主线。作品更在意角色如何在压力下做决定，因此感情的推进方式比较含蓄。</div>
+        </details>
+        <details>
+          <summary>适合什么样的阅读节奏？</summary>
+          <div class="faq-body">建议一次读两个章节左右，尤其是博弈段落，前后对话的逻辑需要连贯才能体会。转折之后回看铺垫，常有新的发现。</div>
+        </details>
+        <details>
+          <summary>本页的章节条目是原文吗？</summary>
+          <div class="faq-body">不是。本页条目是对作品脉络的主题化梳理与导读，用于检索和回顾，并非原文转载。阅读原文请前往正规渠道。</div>
+        </details>
+        <details>
+          <summary>页面上的“收藏”和“有用”会保存吗？</summary>
+          <div class="faq-body">收藏与点赞状态在当前页面内即时生效，刷新后会恢复初始状态。它们的作用是帮助你在浏览过程中标记感兴趣的脉络。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow">阅读提醒</span>
+          <h2>想第一时间拿到新导读？</h2>
+          <p>留下邮箱，我们会在每次整理《清冷美人的神奇游戏》相关脉络与阅读问答更新时提醒你。只发与作品相关的内容，不打扰。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn" type="submit">订阅导读</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>清冷美人的神奇游戏</h3>
+        <p>围绕作品《清冷美人的神奇游戏》的导读与信息整理站点，涵盖作品简介、章节脉络、人物档案与阅读问答，帮助读者高效了解抹茶冰沙的这部作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-list">
+          <li><a href="#about">作品简介</a></li>
+          <li><a href="#chapters">章节导航</a></li>
+          <li><a href="#roles">人物档案</a></li>
+          <li><a href="#review">深度解析</a></li>
+          <li><a href="#faq">阅读问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul class="footer-list">
+          <li><a href="#about">清冷美人的神奇游戏</a></li>
+          <li><a href="#chapters">抹茶冰沙全文免费</a></li>
+          <li><a href="#roles">清冷美人人物档案</a></li>
+          <li><a href="#review">神奇游戏规则解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清冷美人的神奇游戏导读页 · 内容仅供信息整理与阅读参考</span>
+      <span>页面整理时间：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"清冷美人的神奇游戏",
+  "url":"https://www.qinglengmeiren.example/",
+  "description":"清冷美人的神奇游戏by抹茶冰沙全文免费相关导读与信息整理页面，包含作品简介、章节脉络、人物档案与阅读问答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qinglengmeiren.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"清冷美人的神奇游戏",
+  "author":{"@type":"Person","name":"抹茶冰沙"},
+  "inLanguage":"zh-CN",
+  "bookFormat":"https://schema.org/EBook",
+  "isAccessibleForFree":true,
+  "description":"以清冷美人为主角的都市情感博弈作品，围绕规则、选择与克制展开。"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 阅读进度条与回到顶部 ---------- */
+  var progressBar = document.getElementById('progressBar');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progressBar.style.width = pct + '%';
+    if(h.scrollTop > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 章节筛选与搜索 ---------- */
+  var grid = document.getElementById('chapterGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.chapter'));
+  var searchInput = document.getElementById('chapterSearch');
+  var chipGroup = document.getElementById('chipGroup');
+  var chipList = Array.prototype.slice.call(chipGroup.querySelectorAll('.chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === '全部') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共 ' + cards.length + ' 条脉络，当前显示 ' + shown + ' 条。';
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chipList.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    activeCat = btn.dataset.filter;
+    applyFilter();
+  });
+
+  /* ---------- 点赞与收藏状态 ---------- */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var numEl = card.querySelector('.like-num');
+    likeBtn.addEventListener('click', function(){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        numEl.textContent = Math.max(0, n - 1);
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        numEl.textContent = n + 1;
+        showToast('已标记：这条脉络对你有用');
+      }
+    });
+
+    var favBtn = card.querySelector('.fav-btn');
+    favBtn.addEventListener('click', function(){
+      var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        favBtn.setAttribute('aria-pressed','false');
+        favBtn.textContent = '收藏';
+      }else{
+        favBtn.setAttribute('aria-pressed','true');
+        favBtn.textContent = '已收藏';
+        showToast('已收藏这条阅读脉络');
+      }
+    });
+  });
+
+  /* ---------- 分享 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接，可分享给同好');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    }else{
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功！导读更新时会提醒你');
+    subForm.reset();
+  });
+
+  /* ---------- FAQ：一次只展开一个（可选体验优化） ---------- */
+  var detailsList = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        detailsList.forEach(function(other){
+          if(other !== d) other.open = false;
+        });
+      }
+    });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
